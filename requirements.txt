@@ -2,3 +2,4 @@ Flask
 Flask-CORS
 OpenAI
 gunicorn
+mysql-connector-python
